@@ -4180,36 +4180,6 @@
       <!-- Completed Projects -->
       <div class="project-section">
     <div class="projects-grid">
-          <!-- First Dollar -->
-      <div class="project-card">
-            <div class="project-image">
-              <img src="firstdollar.png" alt="First Dollar" loading="lazy" decoding="async" />
-              <div class="project-status completed">Hackathon</div>
-            </div>
-        <div class="project-content">
-          <h3>First Dollar - Hack AI x Stan</h3>
-              <p class="project-tagline">Find the fastest thing you can sell, and who to sell it to.</p>
-              <p class="project-description">First Dollar takes creators with no audience from $0 to their first sale. An AI interview builds a creator profile, maps their warm network, and a Python simulation engine ranks info products by their odds of a first sale in 30 days, then drafts the product and a seven-day launch plan.</p>
-          <div class="tech-tags">
-                <span>Next.js</span><span>TypeScript</span><span>Python</span><span>numpy</span><span>Claude</span><span>Railway</span>
-          </div>
-          <div class="project-buttons">
-                <a href="https://firstdollar-production.up.railway.app/about" class="btn btn-primary" target="_blank">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 4px;">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
-                  </svg>
-                  Live Site
-                </a>
-                <a href="https://devpost.com/software/first-dollar?ref_content=my-projects-tab&ref_feature=my_projects" class="btn btn-secondary" target="_blank">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 4px;">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
-                  </svg>
-                  Devpost
-                </a>
-          </div>
-        </div>
-      </div>
-
           <!-- Notipply -->
       <div class="project-card">
             <div class="project-image">
@@ -5795,7 +5765,7 @@ document.addEventListener('DOMContentLoaded', function() {
   function initProjView() {
     var proj = document.querySelector(".one-page #projects");
     if (!proj) return;
-    var keep = /first dollar|notipply|frontline|refynprompts/i;
+    var keep = /notipply|frontline|refynprompts/i;
     var cards = proj.querySelectorAll(".project-card");
     var hidden = 0;
     cards.forEach(function (c) {
