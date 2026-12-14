@@ -192,3 +192,67 @@ html.portfolio-popover-open .custom-cursor-canvas { opacity: 0 !important; }
   .one-page .project-buttons .btn,
   .one-page .hackathon-buttons .btn { transition: none !important; }
 }
+
+/* "Try it on the App Store" card shown beside a hovered project. */
+.app-store-popup {
+  position: fixed;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+  padding: 10px;
+  background: rgba(250, 248, 244, 0.98);
+  color: #111;
+  border: 1px solid rgba(70, 70, 90, 0.16);
+  border-radius: 14px;
+  box-shadow: 0 16px 48px rgba(35, 40, 65, 0.22);
+  text-decoration: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-8px);
+  transition: opacity 220ms ease, transform 320ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 220ms;
+}
+.app-store-popup.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: none;
+  transition-delay: 0s;
+}
+.app-store-popup-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 651;
+  border-radius: 8px;
+  background: #1c1c1e;
+}
+.app-store-popup-row { display: flex; align-items: center; gap: 12px; padding: 0 4px 4px; }
+.app-store-popup-icon {
+  flex: 0 0 44px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+.app-store-popup-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.app-store-popup-kicker {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #85858c;
+}
+.app-store-popup-title { font-size: 14px; line-height: 1.25; color: #111; }
+.app-store-popup-cta {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #477ca5;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 240ms ease;
+}
+.app-store-popup:is(:hover, :focus-visible) .app-store-popup-cta { text-decoration-color: #89cff0; }
+@media (prefers-reduced-motion: reduce) {
+  .app-store-popup { transition: none; transform: none; }
+}
